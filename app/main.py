@@ -49,3 +49,6 @@ def topics():
 @app.post("/api/chat", response_model=ChatResponse)
 def chat(payload: ChatRequest):
     return ChatResponse(**engine.answer(payload.mensaje))
+
+from app.monitoring import configure_monitoring
+configure_monitoring(app)
