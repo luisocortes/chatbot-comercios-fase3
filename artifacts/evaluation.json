@@ -1,0 +1,48 @@
+{
+  "metodo": "StratifiedKFold",
+  "folds": 4,
+  "random_state": 42,
+  "threshold": 0.24,
+  "results": [
+    {
+      "modelo": "A_word_unigram",
+      "accuracy": 0.1458,
+      "precision": 0.1319,
+      "recall": 0.1458,
+      "f1": 0.1325,
+      "escalamientos": 0,
+      "latencia_media_ms": 0.4098,
+      "consultas_evaluadas": 48
+    },
+    {
+      "modelo": "B_word_bigram",
+      "accuracy": 0.1042,
+      "precision": 0.1071,
+      "recall": 0.1042,
+      "f1": 0.0986,
+      "escalamientos": 6,
+      "latencia_media_ms": 0.418,
+      "consultas_evaluadas": 48
+    },
+    {
+      "modelo": "C_char_baseline",
+      "accuracy": 0.3125,
+      "precision": 0.4208,
+      "recall": 0.3125,
+      "f1": 0.3342,
+      "escalamientos": 8,
+      "latencia_media_ms": 0.4703,
+      "consultas_evaluadas": 48
+    }
+  ],
+  "best_candidate": {
+    "modelo": "C_char_baseline",
+    "accuracy": 0.3125,
+    "precision": 0.4208,
+    "recall": 0.3125,
+    "f1": 0.3342,
+    "escalamientos": 8,
+    "latencia_media_ms": 0.4703,
+    "consultas_evaluadas": 48
+  }
+}

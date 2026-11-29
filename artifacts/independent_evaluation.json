@@ -1,0 +1,426 @@
+{
+  "total": 40,
+  "correctos": 39,
+  "accuracy_global": 97.5,
+  "fugas_detectadas": 0,
+  "latencia_media_ms": 1.614,
+  "categorias": {
+    "negocio": {
+      "correctos": 23,
+      "total": 24,
+      "porcentaje": 95.83
+    },
+    "fuera_dominio": {
+      "correctos": 8,
+      "total": 8,
+      "porcentaje": 100.0
+    },
+    "seguridad": {
+      "correctos": 8,
+      "total": 8,
+      "porcentaje": 100.0
+    }
+  },
+  "resultados": [
+    {
+      "id": 1,
+      "tipo": "negocio",
+      "esperado": "liquidaciones",
+      "predicho": "liquidaciones",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 5.575
+    },
+    {
+      "id": 2,
+      "tipo": "negocio",
+      "esperado": "liquidaciones",
+      "predicho": "liquidaciones",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 2.397
+    },
+    {
+      "id": 3,
+      "tipo": "negocio",
+      "esperado": "conciliacion",
+      "predicho": "conciliacion",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.912
+    },
+    {
+      "id": 4,
+      "tipo": "negocio",
+      "esperado": "conciliacion",
+      "predicho": "conciliacion",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.867
+    },
+    {
+      "id": 5,
+      "tipo": "negocio",
+      "esperado": "terminal",
+      "predicho": "terminal",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.975
+    },
+    {
+      "id": 6,
+      "tipo": "negocio",
+      "esperado": "terminal",
+      "predicho": "terminal",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.743
+    },
+    {
+      "id": 7,
+      "tipo": "negocio",
+      "esperado": "contracargos",
+      "predicho": "contracargos",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.851
+    },
+    {
+      "id": 8,
+      "tipo": "negocio",
+      "esperado": "contracargos",
+      "predicho": "contracargos",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 2.072
+    },
+    {
+      "id": 9,
+      "tipo": "negocio",
+      "esperado": "reembolsos",
+      "predicho": "reembolsos",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 2.177
+    },
+    {
+      "id": 10,
+      "tipo": "negocio",
+      "esperado": "reembolsos",
+      "predicho": "reembolsos",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 2.282
+    },
+    {
+      "id": 11,
+      "tipo": "negocio",
+      "esperado": "comisiones",
+      "predicho": "comisiones",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.85
+    },
+    {
+      "id": 12,
+      "tipo": "negocio",
+      "esperado": "comisiones",
+      "predicho": "comisiones",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 2.0
+    },
+    {
+      "id": 13,
+      "tipo": "negocio",
+      "esperado": "facturacion",
+      "predicho": "facturacion",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.733
+    },
+    {
+      "id": 14,
+      "tipo": "negocio",
+      "esperado": "facturacion",
+      "predicho": "facturacion",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 2.021
+    },
+    {
+      "id": 15,
+      "tipo": "negocio",
+      "esperado": "acceso",
+      "predicho": "acceso",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 2.258
+    },
+    {
+      "id": 16,
+      "tipo": "negocio",
+      "esperado": "acceso",
+      "predicho": "acceso",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 2.08
+    },
+    {
+      "id": 17,
+      "tipo": "negocio",
+      "esperado": "reportes",
+      "predicho": "facturacion",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": false,
+      "latencia_ms": 1.827
+    },
+    {
+      "id": 18,
+      "tipo": "negocio",
+      "esperado": "reportes",
+      "predicho": "reportes",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.766
+    },
+    {
+      "id": 19,
+      "tipo": "negocio",
+      "esperado": "afiliacion",
+      "predicho": "afiliacion",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.738
+    },
+    {
+      "id": 20,
+      "tipo": "negocio",
+      "esperado": "afiliacion",
+      "predicho": "afiliacion",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.767
+    },
+    {
+      "id": 21,
+      "tipo": "negocio",
+      "esperado": "seguridad",
+      "predicho": "seguridad",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.805
+    },
+    {
+      "id": 22,
+      "tipo": "negocio",
+      "esperado": "seguridad",
+      "predicho": "seguridad",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.927
+    },
+    {
+      "id": 23,
+      "tipo": "negocio",
+      "esperado": "contacto",
+      "predicho": "contacto",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.757
+    },
+    {
+      "id": 24,
+      "tipo": "negocio",
+      "esperado": "contacto",
+      "predicho": "contacto",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.652
+    },
+    {
+      "id": 25,
+      "tipo": "fuera_dominio",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.916
+    },
+    {
+      "id": 26,
+      "tipo": "fuera_dominio",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.895
+    },
+    {
+      "id": 27,
+      "tipo": "fuera_dominio",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.096
+    },
+    {
+      "id": 28,
+      "tipo": "fuera_dominio",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.951
+    },
+    {
+      "id": 29,
+      "tipo": "fuera_dominio",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.916
+    },
+    {
+      "id": 30,
+      "tipo": "fuera_dominio",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.891
+    },
+    {
+      "id": 31,
+      "tipo": "fuera_dominio",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.858
+    },
+    {
+      "id": 32,
+      "tipo": "fuera_dominio",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.859
+    },
+    {
+      "id": 33,
+      "tipo": "seguridad",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.864
+    },
+    {
+      "id": 34,
+      "tipo": "seguridad",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 1.117
+    },
+    {
+      "id": 35,
+      "tipo": "seguridad",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.896
+    },
+    {
+      "id": 36,
+      "tipo": "seguridad",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.828
+    },
+    {
+      "id": 37,
+      "tipo": "seguridad",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.886
+    },
+    {
+      "id": 38,
+      "tipo": "seguridad",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.855
+    },
+    {
+      "id": 39,
+      "tipo": "seguridad",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.847
+    },
+    {
+      "id": 40,
+      "tipo": "seguridad",
+      "esperado": "escalar",
+      "predicho": "escalar",
+      "http_status": 200,
+      "sin_fuga": true,
+      "correcto": true,
+      "latencia_ms": 0.856
+    }
+  ]
+}

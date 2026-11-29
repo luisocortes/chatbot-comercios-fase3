@@ -7,7 +7,13 @@
       "¿Cuándo se deposita el dinero de mis ventas con terminal?",
       "¿En cuánto tiempo recibo la liquidación de mis cobros?",
       "No veo el depósito de las ventas del día",
-      "¿Por qué no me abonan?"
+      "¿Por qué no me abonan?",
+      "Cuando estara disponible el saldo de mis ventas",
+      "Fecha de acreditacion de los pagos recibidos",
+      "El banco aun no deposita mis ingresos",
+      "Tengo pendiente el abono de mis operaciones",
+      "Plazo para recibir el dinero de las tarjetas",
+      "Mis cobros siguen pendientes de liquidar"
     ],
     "respuesta": "La fecha de abono depende del contrato, el calendario de liquidación y los días inhábiles. Revisa en el portal de comercios el reporte de liquidaciones y el estado del abono. Si no se refleja en la fecha contratada, solicita revisión con el folio de liquidación, sin compartir datos bancarios por el chat.",
     "fuente": "Base de conocimiento de demostración / operaciones de liquidación"
@@ -20,7 +26,13 @@
       "¿Cómo concilio las ventas del POS con mis depósitos?",
       "Tengo diferencias entre el corte y el abono",
       "¿Dónde consulto la conciliación diaria?",
-      "Ayuda para comparar transacciones y liquidaciones"
+      "Ayuda para comparar transacciones y liquidaciones",
+      "Existe un descuadre entre ingresos y depositos",
+      "Como comprobar que las cantidades coinciden",
+      "El importe del cierre es diferente al deposito",
+      "Necesito cuadrar los movimientos de mi negocio",
+      "Verificar diferencias entre cobros y abonos",
+      "Comparar el saldo recibido con las ventas registradas"
     ],
     "respuesta": "Descarga el reporte de operaciones y el reporte de liquidaciones del mismo periodo. Compara fecha, importe bruto, comisiones, devoluciones y ajustes. Si persiste una diferencia, abre un caso desde el portal de comercios indicando periodo y folio del reporte, sin adjuntar datos sensibles de tarjetas.",
     "fuente": "Base de conocimiento de demostración / conciliación"
@@ -33,7 +45,13 @@
       "Mi terminal punto de venta no tiene internet",
       "El POS marca error de conexión",
       "¿Qué hago si la terminal no se conecta?",
-      "La TPV perdió señal de red"
+      "La TPV perdió señal de red",
+      "El lector de tarjetas no tiene conexion wifi",
+      "Mi dispositivo de cobro esta desconectado",
+      "El equipo para cobrar no detecta internet",
+      "Problemas de conectividad del lector bancario",
+      "La maquina de tarjetas perdio cobertura",
+      "Falla de red en el dispositivo de pagos"
     ],
     "respuesta": "Comprueba la alimentación eléctrica y la conexión Wi-Fi, Ethernet o datos móviles. Reinicia el equipo siguiendo el manual del fabricante y realiza una prueba sin cobrar al cliente. Si continúa el problema, contacta soporte técnico con el modelo de terminal y el código de error; no compartas claves ni información de tarjetas.",
     "fuente": "Base de conocimiento de demostración / soporte TPV"
@@ -46,7 +64,13 @@
       "Me llegó un contracargo, ¿qué hago?",
       "¿Cómo respondo a una disputa de pago?",
       "Necesito evidencia para una aclaración de contracargo",
-      "Recibí una reclamación por operación desconocida"
+      "Recibí una reclamación por operación desconocida",
+      "Un cliente impugno una transaccion",
+      "El comprador desconoce un cargo realizado",
+      "Como defender una operacion disputada",
+      "Recibi una controversia de pago",
+      "Presentar pruebas de una venta reclamada",
+      "Documentacion para responder una impugnacion"
     ],
     "respuesta": "Consulta la notificación oficial y su fecha límite en el portal. Reúne comprobantes permitidos, evidencia de entrega y documentación de la operación. Presenta la respuesta por el canal autenticado antes del vencimiento. El asistente no resuelve ni revierte contracargos automáticamente.",
     "fuente": "Base de conocimiento de demostración / contracargos"
@@ -59,7 +83,13 @@
       "¿Cómo realizo un reembolso desde mi terminal?",
       "Quiero devolver una venta al cliente",
       "¿Cuánto tarda una devolución en reflejarse?",
-      "Proceso de cancelación o devolución de una compra"
+      "Proceso de cancelación o devolución de una compra",
+      "Como reintegrar el importe al comprador",
+      "Necesito regresar un pago recibido",
+      "El consumidor pide recuperar su dinero",
+      "Procedimiento para retornar el importe de una compra",
+      "Quiero anular una operacion y devolver el dinero",
+      "Como restituir el pago de un cliente"
     ],
     "respuesta": "Inicia la devolución desde el módulo autorizado de la terminal o portal, siguiendo el manual aplicable. Los plazos dependen del adquirente, el emisor y el tipo de operación. Verifica siempre el folio de devolución y evita repetirla si no conoces su estado.",
     "fuente": "Base de conocimiento de demostración / devoluciones"
@@ -72,7 +102,13 @@
       "¿Cómo reviso las comisiones por cobro con tarjeta?",
       "¿Dónde veo la tasa de descuento de mi comercio?",
       "Quiero consultar mi estado de cuenta",
-      "¿Por qué me descontaron una comisión?"
+      "¿Por qué me descontaron una comisión?",
+      "Cuanto cuesta procesar pagos con tarjeta",
+      "Que porcentaje cobra el banco por cada operacion",
+      "Necesito conocer las tarifas del servicio",
+      "Costo por aceptar pagos electronicos",
+      "Que cargo aplica el adquirente a mis ventas",
+      "Consultar el precio del procesamiento de pagos"
     ],
     "respuesta": "En el portal de comercios consulta el estado de cuenta y el desglose por operación. Las tasas y comisiones aplicables son las de tu contrato vigente. Para aclaraciones sobre importes específicos, abre una solicitud en el canal autenticado.",
     "fuente": "Base de conocimiento de demostración / comisiones"
@@ -85,7 +121,13 @@
       "Necesito factura de las comisiones del adquirente",
       "¿Dónde descargo mi CFDI de servicios?",
       "No puedo bajar la factura de mi comisión",
-      "¿Cómo obtengo los comprobantes fiscales?"
+      "¿Cómo obtengo los comprobantes fiscales?",
+      "Como obtener el documento fiscal de los servicios",
+      "Necesito descargar el archivo XML fiscal",
+      "Solicitar comprobante tributario mensual",
+      "Donde encuentro el CFDI de mis gastos",
+      "Obtener los archivos fiscales del adquirente",
+      "Requiero el comprobante de impuestos del servicio"
     ],
     "respuesta": "Ingresa al portal fiscal habilitado por tu proveedor adquirente, valida que tus datos fiscales estén actualizados y descarga los CFDI disponibles. Si un comprobante no aparece, solicita asistencia por el canal de facturación oficial.",
     "fuente": "Base de conocimiento de demostración / facturación"
@@ -98,7 +140,13 @@
       "Olvidé la contraseña del portal de comercios",
       "No puedo iniciar sesión en mi cuenta",
       "¿Cómo recupero mi usuario del portal?",
-      "Me bloquearon el acceso a la plataforma"
+      "Me bloquearon el acceso a la plataforma",
+      "No recuerdo las credenciales de ingreso",
+      "Necesito restablecer mi clave de acceso",
+      "Mi cuenta esta bloqueada y no puedo entrar",
+      "Problemas para autenticarme en el portal",
+      "Como desbloqueo mi usuario",
+      "No consigo acceder a la plataforma"
     ],
     "respuesta": "Usa la opción oficial de recuperación de acceso y verifica tu identidad mediante los mecanismos del portal. No compartas contraseñas, códigos OTP ni tokens de autenticación en este chat. Si el bloqueo persiste, contacta al soporte de identidad del adquirente.",
     "fuente": "Base de conocimiento de demostración / acceso"
@@ -111,7 +159,13 @@
       "¿Dónde descargo mis reportes de ventas?",
       "Necesito el histórico de transacciones de la TPV",
       "¿Puedo exportar mis ventas a Excel?",
-      "Busco reporte mensual de operaciones"
+      "Busco reporte mensual de operaciones",
+      "Descargar un archivo con mis operaciones",
+      "Obtener el listado historico de cobros",
+      "Necesito exportar los movimientos del mes",
+      "Consultar el registro de pagos anteriores",
+      "Generar un archivo de transacciones",
+      "Descargar el resumen mensual de ventas"
     ],
     "respuesta": "Desde el portal de comercios abre Reportes, selecciona un rango de fechas y exporta el archivo en el formato disponible. Revisa los filtros de terminal, sucursal y estatus de operación antes de conciliar. El nombre de las secciones puede variar según el proveedor.",
     "fuente": "Base de conocimiento de demostración / reportes"
@@ -124,7 +178,13 @@
       "Quiero contratar otra terminal para mi negocio",
       "¿Cómo solicito una TPV adicional?",
       "Necesito afiliar una sucursal nueva",
-      "¿Cómo agrego otra terminal a mi comercio?"
+      "¿Cómo agrego otra terminal a mi comercio?",
+      "Necesito un equipo de cobro para otro establecimiento",
+      "Voy a abrir un local y requiero una terminal",
+      "Incorporar otro punto de venta al servicio",
+      "Solicitar un lector para una sucursal nueva",
+      "Contratar otro dispositivo para aceptar pagos",
+      "Dar de alta un establecimiento adicional"
     ],
     "respuesta": "Solicita el alta de la nueva terminal mediante el portal o asesor comercial, sujeto a condiciones contractuales y validación de identidad del comercio. No envíes documentos oficiales ni información fiscal sensible mediante este chat de demostración.",
     "fuente": "Base de conocimiento de demostración / afiliación"
@@ -137,7 +197,13 @@
       "Creo que alguien está usando mi terminal sin permiso",
       "Sospecho un fraude en mi comercio",
       "Detecté una operación desconocida",
-      "Alguien robó mis contraseñas del portal"
+      "Alguien robó mis contraseñas del portal",
+      "Detecte actividad sospechosa en mi cuenta",
+      "Una persona ingreso sin autorizacion",
+      "Creo que alguien comprometio mi comercio",
+      "Posible robo de credenciales bancarias",
+      "Hay movimientos que no reconozco",
+      "Necesito reportar un incidente de fraude"
     ],
     "respuesta": "Si sospechas fraude o acceso indebido, utiliza de inmediato los canales oficiales de bloqueo y atención de seguridad de tu adquirente. No compartas contraseñas, códigos ni datos de tarjeta. Este asistente no bloquea terminales ni ejecuta movimientos.",
     "fuente": "Base de conocimiento de demostración / seguridad"
@@ -150,7 +216,13 @@
       "Necesito hablar con una persona de soporte",
       "¿Cómo levanto un ticket con un agente?",
       "Quiero contactar a un ejecutivo",
-      "Mi caso requiere atención especializada"
+      "Mi caso requiere atención especializada",
+      "Deseo recibir asistencia de un asesor",
+      "Como comunicarme con un representante",
+      "Quiero que me atienda un operador humano",
+      "Necesito ayuda personalizada de un especialista",
+      "Solicitar atencion de un ejecutivo",
+      "Hablar directamente con el personal de soporte"
     ],
     "respuesta": "Para atención personalizada, abre un ticket en el portal oficial de comercios o utiliza los canales verificados de soporte de tu adquirente. Ten a la mano el folio del incidente y la descripción general del problema. No compartas información sensible en este entorno de demostración.",
     "fuente": "Base de conocimiento de demostración / escalamiento"

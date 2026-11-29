@@ -5,3 +5,15 @@ __pycache__/
 .env
 *.log
 *.egg-info/
+
+# Fase III - Archivos locales
+.venv/
+__pycache__/
+.pytest_cache/
+mlflow.db
+mlflow.db-*
+mlruns/
+mlartifacts/
+logs/
+.env
+artifacts/baseline_v1/
