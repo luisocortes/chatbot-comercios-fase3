@@ -39,7 +39,7 @@ function Reconcile {
 
     $health = Invoke-RestMethod http://localhost:8000/api/health
 
-    if ($health.status -ne "ok") {
+    if ($health.estado -ne "ok") {
         throw "Health check no satisfactorio"
     }
 
@@ -57,3 +57,4 @@ do {
         Start-Sleep -Seconds 60
     }
 } while ($Watch)
+
